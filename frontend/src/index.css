@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-xl border border-gray-200 shadow-sm;
+  }
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-brand-600 text-white font-medium
+           hover:bg-brand-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-gray-300 bg-white
+           text-gray-700 font-medium hover:bg-gray-50 disabled:opacity-50 transition-colors;
+  }
+  .score-bar {
+    @apply h-2 rounded-full bg-gray-100 overflow-hidden;
+  }
+  .score-fill {
+    @apply h-full rounded-full transition-all duration-500;
+  }
+}

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.env
+.env.*
+backend/.env
+frontend/.env
+*.env.local
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Azure / secrets
+*.pem
+*.key
+
+# Vite
+frontend/dist/
